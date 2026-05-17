@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تصميم مطابق مع شعار الصورة</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #e8e8ea;
+      direction: rtl;
+      font-family: Arial, sans-serif;
+    }
+
+    .page {
+      position: relative;
+      width: 900px;
+      height: 1280px;
+      background: #fbfbfb;
+      overflow: hidden;
+      border-radius: 16px;
+      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.08);
+    }
+
+    .logo-holder {
+      position: absolute;
+      top: 24px;
+      left: 24px;
+      width: 160px;
+      height: auto;
+      padding: 8px;
+      background: rgba(255,255,255,0.95);
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+    }
+
+    .logo-holder img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+    }
+
+    .page::before {
+      content: "";
+      position: absolute;
+      left: 18px;
+      top: 46px;
+      bottom: 48px;
+      width: 4px;
+      border-radius: 3px;
+      background: linear-gradient(180deg, rgba(215, 215, 215, 0.95), rgba(241, 241, 241, 0.6));
+    }
+
+    .pattern {
+      position: absolute;
+      top: 44px;
+      right: 44px;
+      width: 240px;
+      height: 118px;
+      border-radius: 14px;
+      background: rgba(250, 250, 250, 0.95);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%23c8c8c8' stroke-width='1'%3E%3Cpath d='M20 0 L40 0 L60 20 L60 40 L40 60 L20 60 L0 40 L0 20 Z'/%3E%3Cpath d='M20 0 L0 20 M40 0 L60 20 M60 40 L40 60 M0 40 L20 60'/%3E%3C/g%3E%3C/svg%3E");
+      background-size: 60px 60px;
+      opacity: 0.32;
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,0.5);
+    }
+
+    .bottom-decor {
+      position: absolute;
+      left: 36px;
+      bottom: 36px;
+      width: 380px;
+      height: 190px;
+    }
+
+    .shape {
+      position: absolute;
+      border-radius: 120px 120px 90px 90px;
+      filter: drop-shadow(0 10px 18px rgba(10, 40, 90, 0.12));
+    }
+
+    .shape.one {
+      bottom: 0;
+      left: 0;
+      width: 260px;
+      height: 150px;
+      background: linear-gradient(135deg, #0c5bbe 0%, #0f7be5 100%);
+    }
+
+    .shape.two {
+      bottom: 22px;
+      left: 52px;
+      width: 200px;
+      height: 118px;
+      background: linear-gradient(135deg, #1a7df0 0%, #0f5dbe 100%);
+      opacity: 0.92;
+    }
+
+    .shape.three {
+      bottom: 10px;
+      left: 132px;
+      width: 150px;
+      height: 104px;
+      background: linear-gradient(135deg, #3f9dff 0%, #1c65c7 100%);
+      opacity: 0.92;
+    }
+
+    .bottom-line {
+      position: absolute;
+      left: 44px;
+      right: 44px;
+      bottom: 44px;
+      height: 3px;
+      background: #bec2c8;
+    }
+
+    .bottom-line::after {
+      content: "";
+      position: absolute;
+      top: -9px;
+      right: -22px;
+      width: 0;
+      height: 0;
+      border-top: 10px solid transparent;
+      border-bottom: 10px solid transparent;
+      border-left: 20px solid #9a9fa9;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="logo-holder">
+      <img src="https://i.postimg.cc/Zqnkn68m/Screenshot-20260511-000504-Chrome.jpg" alt="شعار الصورة" />
+    </div>
+    <div class="pattern"></div>
+    <div class="bottom-decor">
+      <div class="shape one"></div>
+      <div class="shape two"></div>
+      <div class="shape three"></div>
+    </div>
+    <div class="bottom-line"></div>
+  </div>
+</body>
+</html>
